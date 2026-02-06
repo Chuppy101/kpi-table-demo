@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>KPI Table</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <div class="stack">
+        <section class="card">
+          <table class="kpi-table" aria-label="KPI table">
+            <colgroup>
+              <col class="col-name" />
+              <col class="col-today" />
+              <col class="col-yesterday" />
+              <col class="col-week" />
+            </colgroup>
+
+            <thead>
+              <tr>
+                <th class="th th--name">Показатель</th>
+                <th class="th th--today">Текущий день</th>
+                <th class="th">Вчера</th>
+                <th class="th">Этот день недели</th>
+              </tr>
+            </thead>
+
+            <tbody id="kpiTbody"></tbody>
+          </table>
+        </section>
+
+        <div class="page-help" aria-label="Подсказки по управлению графиком">
+          <div class="help-title">Управление графиком</div>
+
+          <ul class="help-list">
+            <li class="help-item">
+              <span class="help-chip">Масштаб</span>
+              <span>Зажми <kbd>ЛКМ</kbd> и выдели диапазон по оси X.</span>
+            </li>
+
+            <li class="help-item">
+              <span class="help-chip">Сброс</span>
+              <span>Нажми кнопку <span class="help-icon" aria-hidden="true">↺</span> в правом верхнем углу графика.</span>
+            </li>
+
+            <li class="help-item">
+              <span class="help-chip">Перемещение</span>
+              <span>Когда зум активен, удерживай <kbd>Space</kbd> и тяни мышью влево или вправо.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
